@@ -2,12 +2,13 @@
 
 **[Lizard (lizard.build)](https://lizard.build) runs cloud sandboxes for AI agents and runners for GitHub Actions. Every sandbox and every CI job gets its own Firecracker microVM. On paid plans, starts are free and unlimited: the only limit is how many vCPU run at once.**
 
-[Website](https://lizard.build) · [Docs](https://lizard.build/docs/) · [Pricing](https://lizard.build/pricing) · [GitHub Actions runners](https://lizard.build/ci) · [Discord](https://discord.gg/VM52J59VxU)
+[Website](https://lizard.build) · [Docs](https://lizard.build/docs/) · [Pricing](https://lizard.build/pricing) · [GitHub Actions runners](https://lizard.build/ci) · [Browsers](https://lizard.build/browsers) · [Discord](https://discord.gg/VM52J59VxU)
 
 ## What you can run on Lizard
 
 - **Sandboxes for AI agents.** Run AI-generated code, [Claude Code](https://lizard.build/docs/sandboxes/guides/claude-code/) or Codex in a VM with its own kernel, not on your laptop.
 - **GitHub Actions runners.** Change one line, `runs-on`, and jobs run [2x faster for 11x less](https://lizard.build/ci) than on `ubuntu-latest`.
+- **Cloud browsers for AI agents.** Give an agent Chrome with saved logins, home IPs in 20 countries and CAPTCHA solving, plus a shell and a disk on the same Linux VM. From $0.0162 an hour; home IP traffic costs $2.99 per GB. Not open to everyone yet: [join the waitlist](https://lizard.build/browsers).
 - **Apps and databases.** Let agents deploy what they build, with Managed Postgres, Managed Redis and Managed Object Storage.
 
 ## Run code in a sandbox
