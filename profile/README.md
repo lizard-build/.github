@@ -33,7 +33,7 @@ Coding agents can learn Lizard from Lizard Skill: `npx skills add lizard-build/s
 
 ## Lizard Sandboxes: price, speed and limits
 
-| | |
+| What | Lizard Sandboxes |
 |---|---|
 | Isolation | One Firecracker microVM per sandbox, each with its own kernel |
 | Median start | 228 ms from the create request to the first Python output |
